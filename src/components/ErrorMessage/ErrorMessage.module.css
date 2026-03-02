@@ -1,0 +1,12 @@
+.error {
+  padding: 10px 14px;
+  background: #1a0000;
+  border: 1px solid #550000;
+  border-radius: 8px;
+  color: #ff6b6b;
+  font-size: 0.85rem;
+}
+
+.error p {
+  margin: 0;
+}
